@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "379840730583",
+    "project_id": "w4-sit21-40147",
+    "storage_bucket": "w4-sit21-40147.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:379840730583:android:24900a6638b88a2efd6792",
+        "android_client_info": {
+          "package_name": "com.example.w4_10_wichaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs3sMNLkrQin_XKQTaZKBsi7GCElaS4Ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
